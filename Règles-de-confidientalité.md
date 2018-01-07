@@ -1,0 +1,2 @@
+L'application Mediaseb utilise l'accès à la gestion des comptes pour permettre la visualisation de votre compte à la médiathèque de Saint-Sébastien-sur-Loire.
+En aucun cas ces données personnelles ne sont exploitées.
